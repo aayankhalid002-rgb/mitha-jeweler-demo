@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#201b16">
+  <meta name="description" content="Discover timeless-inspired jewellery, elegant gifts and statement pieces at Mitha Jeweler Collection.">
+  <title>Mitha Jeweler Collection | Timeless Elegance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://kit.fontawesome.com/7a4c3c9f1b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="announcement">A LITTLE LUXURY, A LOT OF LOVE <span>✦</span> COMPLIMENTARY GIFT PACKAGING</div>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Mitha Jeweler Collection home"><span class="brand-mark">M</span><span><b>MITHA</b><small>JEWELER COLLECTION</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav" id="nav">
+      <a href="#top" class="active">Home</a><a href="#collections">Collections</a><a href="#shop">Bestsellers</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button class="icon-btn" id="wishlistOpen" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="count" id="wishCount">0</span></button>
+      <button class="icon-btn" id="cartOpen" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="count" id="cartCount">0</span></button>
+    </div>
+  </header>
+  <section class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Search rings, necklaces, earrings..."><button id="closeSearch" aria-label="Close search">×</button></section>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> THE ART OF FINE JEWELLERY <span></span></p>
+        <h1>Elegance that<br><em>lasts forever.</em></h1>
+        <p class="hero-copy">Discover thoughtfully chosen pieces that celebrate your most beautiful moments.</p>
+        <a class="btn btn-gold" href="#collections">Explore the collection <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="hero-note">TIMELESS DESIGN · EVERYDAY LUXURY</div>
+      </div>
+      <div class="hero-index"><b>THE MITHA EDIT</b><span>✦</span> TIMELESS BY DESIGN</div>
+    </section>
+
+    <section class="trust-strip">
+      <div><i class="fa-solid fa-gem"></i><span>Curated elegance</span></div><div><i class="fa-solid fa-box-open"></i><span>Beautiful gift packaging</span></div><div><i class="fa-solid fa-heart"></i><span>Made for your moments</span></div>
+    </section>
+
+    <section class="section collections" id="collections">
+      <div class="section-heading reveal"><p class="eyebrow">FIND YOUR SIGNATURE</p><h2>Explore our <em>collections</em></h2><p>Little details. Lasting impressions.</p></div>
+      <div class="category-grid">
+        <a class="category-card reveal" href="#shop" data-category-link="Necklaces"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85" alt="Gold necklace"><span>01 / NECKLACES</span><b>Necklaces</b><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a class="category-card reveal" href="#shop" data-category-link="Rings"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85" alt="Elegant ring"><span>02 / RINGS</span><b>Rings</b><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a class="category-card reveal" href="#shop" data-category-link="Earrings"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=85" alt="Gold earrings"><span>03 / EARRINGS</span><b>Earrings</b><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a class="category-card reveal" href="#shop" data-category-link="Bridal"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85" alt="Bridal jewellery"><span>04 / BRIDAL</span><b>Bridal edit</b><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="shop-top">
+        <div class="section-heading align-left reveal"><p class="eyebrow">THE MITHA EDIT</p><h2>Pieces to <em>treasure</em></h2><p>Discover the details that make every day special.</p></div>
+        <div class="shop-controls"><label class="sr-only" for="categoryFilter">Filter category</label><select id="categoryFilter"><option value="All">All pieces</option><option>Necklaces</option><option>Rings</option><option>Earrings</option><option>Bangles</option><option>Bracelets</option><option>Bridal</option></select><label class="sr-only" for="sortFilter">Sort products</label><select id="sortFilter"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="center"><button class="btn btn-outline" id="showAll">View all pieces <i class="fa-solid fa-arrow-right"></i></button></div>
+    </section>
+
+    <section class="bridal-banner">
+      <div class="bridal-image"></div><div class="bridal-copy reveal"><p class="eyebrow">FOR YOUR FOREVER MOMENT</p><h2>The bridal<br><em>heirloom edit.</em></h2><p>Statement pieces for celebrations that become memories. Find the finishing touch for your special day.</p><a href="#shop" class="text-link" data-category-link="Bridal">Discover bridal <i class="fa-solid fa-arrow-right"></i></a></div>
+    </section>
+
+    <section class="story section" id="story"><div class="story-image reveal"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1000&q=85" alt="Jewellery craftsmanship"></div><div class="story-copy reveal"><p class="eyebrow">A STORY IN EVERY DETAIL</p><h2>Beauty is in<br><em>the little things.</em></h2><p>At Mitha Jeweler Collection, we believe jewellery is more than an accessory. It is a keepsake, a feeling, and a way to carry your favourite moments with you.</p><p>Explore a considered edit of timeless-inspired designs, selected to bring a touch of radiance to every occasion.</p><a href="#contact" class="text-link">Get in touch <i class="fa-solid fa-arrow-right"></i></a></div></section>
+
+    <section class="quote-section"><span class="quote-mark">“</span><p>Jewellery is the art of keeping<br>your memories close.</p><span class="quote-line"></span><small>MITHA JEWELER COLLECTION</small></section>
+
+    <section class="newsletter section" id="contact"><div class="newsletter-inner reveal"><p class="eyebrow">STAY IN THE KNOW</p><h2>A little sparkle<br><em>in your inbox.</em></h2><p>Be the first to discover new arrivals and collection stories.</p><form id="newsletterForm"><input type="email" placeholder="Your email address" required><button class="btn btn-gold" type="submit">Subscribe <i class="fa-solid fa-arrow-right"></i></button></form><small id="newsletterMessage">By subscribing, you agree to receive collection updates.</small></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a class="brand footer-brand" href="#top"><span class="brand-mark">M</span><span><b>MITHA</b><small>JEWELER COLLECTION</small></span></a><p>Timeless-inspired jewellery<br>for life's beautiful moments.</p><div class="socials"><a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#contact" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a></div></div><div class="footer-links"><div><b>EXPLORE</b><a href="#collections">Collections</a><a href="#shop">Bestsellers</a><a href="#story">Our story</a></div><div><b>ASSISTANCE</b><a href="#contact">Contact us</a><a href="#contact">Care guide</a><a href="#contact">FAQs</a></div><div><b>VISIT OUR WORLD</b><span>Karachi, Pakistan</span><span>Mon – Sat · 11am – 8pm</span><span>Demo contact details</span></div></div><div class="footer-bottom"><span>© 2026 Mitha Jeweler Collection. Demo website.</span><span>CRAFTED WITH ELEGANCE <i>✦</i></span></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Shopping bag</h3></div><button class="close-drawer" data-close aria-label="Close">×</button></div><div class="drawer-body" id="cartItems"></div><div class="drawer-foot"><div class="subtotal"><span>Subtotal</span><b id="cartSubtotal">Rs. 0</b></div><button class="btn btn-gold full" id="checkoutBtn">Continue to checkout <i class="fa-solid fa-arrow-right"></i></button><small>Demo checkout · No real payment will be taken.</small></div></aside>
+  <aside class="drawer" id="wishDrawer"><div class="drawer-head"><div><p class="eyebrow">SAVED FOR LATER</p><h3>Your wishlist</h3></div><button class="close-drawer" data-close aria-label="Close">×</button></div><div class="drawer-body" id="wishItems"></div></aside>
+
+  <div class="modal" id="productModal"><button class="modal-close" data-modal-close aria-label="Close">×</button><div id="modalContent"></div></div>
+  <div class="modal checkout-modal" id="checkoutModal">
+    <button class="modal-close" data-modal-close aria-label="Close">×</button>
+    <div class="checkout-content">
+      <p class="eyebrow">A LITTLE SOMETHING SPECIAL</p>
+      <h2>Complete your <em>demo order.</em></h2>
+      <p class="checkout-intro">This is a demonstration checkout. No real order or payment will be made.</p>
+      <form id="checkoutForm" class="checkout-form">
+        <label>Full name<input name="name" required minlength="2" placeholder="Your full name"></label>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Phone number<input name="phone" type="tel" required minlength="7" placeholder="03xx xxxxxxx"></label>
+        <label>Delivery address<textarea name="address" required minlength="8" placeholder="House, street, area, city"></textarea></label>
+        <div class="checkout-total"><span>Demo order total</span><b id="checkoutTotal">Rs. 0</b></div>
+        <button class="btn btn-gold full" type="submit">Place demo order <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+      <div class="order-success" id="orderSuccess" hidden>
+        <span class="success-icon">✓</span><h3>Thank you!</h3><p id="orderMessage">Your demo order has been created.</p>
+        <button class="btn btn-outline" id="finishOrder">Continue browsing</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/js/app.js"></script>
+</body></html>
